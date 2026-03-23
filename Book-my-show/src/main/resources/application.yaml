@@ -1,3 +1,23 @@
+#spring:
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/postgres
+#    username: postgres
+#    password: postgres
+#    driver-class-name: org.postgresql.Driver
+#
+#  jpa:
+#    hibernate:
+#      ddl-auto: update
+#    show-sql: true
+#    database-platform: org.hibernate.dialect.PostgreSQLDialect
+#
+#
+#    aes:
+#      secret-key: 1234567890123456
+#
+#server:
+#  port: 8081
+
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/postgres
@@ -10,6 +30,10 @@ spring:
       ddl-auto: update
     show-sql: true
     database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+#  THIS MUST BE OUTSIDE spring
+aes:
+  secret-key: 1234567890123456
 
 server:
   port: 8081
